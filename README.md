@@ -8,7 +8,7 @@
 
 ## Sobre mí
 
-- Estudiante Tesista de **Ingeniería Civil en Informática** — Universidad del Bío-Bío.
+- Egresado de **Ingeniería Civil en Informática** — Universidad del Bío-Bío, con **Distinción Máxima (7.0/7.0)**.
 - Titulado en **Técnico de Nivel Medio en Administración mención Recursos Humanos**.
 - Actualmente trabajando como Desarrollador Full Stack en **[Nolan AI Software Limitada](https://nolanai.cl/)**.
 - Fuí durante 1 año ayudante de las carreras **Ingeniería Civil en Informática** e **Ingeniería en Ejecución y Computación Informática** para las asignaturas **Ingeniería de Software** y **Metodologías de Desarrollo** de la Universidad del Bío-Bío, realizando clases prácticas.
